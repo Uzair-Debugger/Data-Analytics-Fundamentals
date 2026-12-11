@@ -1,6 +1,6 @@
-# IDA Lab
+# Data Analytics Fundamentals
 
-Repository of IDA Lab assignments. Folders organized as Number_DescriptiveTitle. Notebooks prefixed with lab.task numbers.
+Repository of Data Analytics Lab assignments covering Python fundamentals, data analysis, preprocessing, cleaning, feature selection, scaling, and model evaluation using Python, NumPy, Pandas, and Jupyter Notebooks.
 
 ## Lab 1: Python Fundamentals
 - Procedures: basic Python programs, conditionals, loops, functions, collections, NumPy arrays, Pandas analysis.
